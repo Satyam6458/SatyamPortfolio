@@ -28,6 +28,21 @@ const stats = [
   { value: "Web + Mobile + Cloud", label: "multi-platform delivery" },
 ];
 
+const platformFocus = [
+  {
+    title: "Android Developer",
+    detail: "React Native, Android delivery, and mobile-ready workflows from the resume.",
+  },
+  {
+    title: "iOS Support",
+    detail: "Cross-platform thinking for iOS-ready product experiences and shared codebases.",
+  },
+  {
+    title: "AWS",
+    detail: "Cloud positioning for modern deployment, infrastructure awareness, and delivery.",
+  },
+];
+
 const skills = [
   {
     title: "Languages",
@@ -281,6 +296,19 @@ function App() {
             { key: stat.label, className: "stat-card" },
             h("strong", null, stat.value),
             h("span", null, stat.label)
+          )
+        )
+      ),
+      h(
+        "section",
+        { className: "platform-grid" },
+        platformFocus.map((item) =>
+          h(
+            "article",
+            { key: item.title, className: "platform-card" },
+            h("span", { className: "platform-kicker" }, "Focus"),
+            h("h3", null, item.title),
+            h("p", null, item.detail)
           )
         )
       ),

@@ -332,9 +332,48 @@ a {
   margin: 1rem 0 1.4rem;
 }
 
+.platform-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
 .stat-card {
   padding: 1.2rem 1.15rem;
   border-radius: 22px;
+}
+
+.platform-card {
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(13, 24, 46, 0.96), rgba(10, 18, 34, 0.7));
+  box-shadow: var(--shadow);
+  border-radius: 22px;
+  padding: 1.15rem;
+}
+
+.platform-kicker {
+  display: inline-flex;
+  margin-bottom: 0.85rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: rgba(34, 197, 94, 0.1);
+  color: #bff3d0;
+}
+
+.platform-card h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  letter-spacing: -0.03em;
+}
+
+.platform-card p {
+  margin: 0.55rem 0 0;
+  color: var(--muted);
+  line-height: 1.65;
 }
 
 .stat-card strong {
@@ -583,6 +622,7 @@ a {
   }
 
   .stats-grid,
+  .platform-grid,
   .skills-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -616,6 +656,7 @@ a {
 
   .contact-inline,
   .stats-grid,
+  .platform-grid,
   .skills-grid {
     grid-template-columns: 1fr;
   }
