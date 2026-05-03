@@ -25,7 +25,7 @@ const stats = [
   { value: "2+ years", label: "full-stack experience" },
   { value: "4 systems", label: "featured in the resume" },
   { value: "React + Node", label: "primary product stack" },
-  { value: "Web + Android", label: "multi-platform delivery" },
+  { value: "Web + Mobile + Cloud", label: "multi-platform delivery" },
 ];
 
 const skills = [
@@ -51,7 +51,19 @@ const skills = [
   },
   {
     title: "Tools",
-    items: ["Git", "GitHub", "Bitbucket", "CI/CD basics", "Docker (basic)", "GCP"],
+    items: [
+      "Git",
+      "GitHub",
+      "Bitbucket",
+      "CI/CD basics",
+      "Docker (basic)",
+      "GCP",
+      "AWS",
+    ],
+  },
+  {
+    title: "Mobile",
+    items: ["Android", "Android Development", "iOS", "React Native"],
   },
 ];
 
@@ -217,7 +229,7 @@ function App() {
           h(
             "p",
             { className: "hero-text" },
-            "Full-Stack Developer with 2+ years of experience building modern web applications using React.js, Node.js, and Java Spring Boot. I focus on reusable UI, strong API design, clean data flow, and reliable product delivery."
+            "Full-Stack Developer with 2+ years of experience building modern web applications using React.js, Node.js, and Java Spring Boot. I also work across Android, iOS, and AWS-backed delivery. I focus on reusable UI, strong API design, clean data flow, and reliable product delivery."
           ),
           h(
             "div",
@@ -254,6 +266,8 @@ function App() {
             h("div", null, "Node.js"),
             h("div", null, "Java"),
             h("div", null, "Android"),
+            h("div", null, "iOS"),
+            h("div", null, "AWS"),
             h("div", null, "PostgreSQL")
           )
         )
@@ -284,7 +298,7 @@ function App() {
             h(
               "p",
               { className: "lead" },
-              "I build scalable full-stack products that are easy to use, easy to maintain, and ready for collaborative teams. My work spans React.js, Node.js, Java Spring Boot, React Native, REST APIs, SQL databases, and cloud-aware delivery."
+              "I build scalable full-stack products that are easy to use, easy to maintain, and ready for collaborative teams. My work spans React.js, Node.js, Java Spring Boot, React Native, Android, iOS, AWS, REST APIs, SQL databases, and cloud-aware delivery."
             )
           ),
           h(
