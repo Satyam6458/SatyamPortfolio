@@ -32,10 +32,10 @@ git push -u origin main
 
 3. Open the repo on GitHub.
 4. Go to `Settings` > `Pages`.
-5. Under `Build and deployment`, set `Source` to `Deploy from a branch`.
-6. Choose branch `main` and folder `/ (root)`.
-7. Save.
-8. Wait for GitHub Pages to publish the site.
+5. Under `Build and deployment`, set `Source` to `GitHub Actions`.
+6. Push this repo to `main`.
+7. GitHub Actions will deploy automatically on every push to `main`.
+8. Wait for the workflow to finish.
 9. Open the URL shown by GitHub Pages, usually:
 
 ```text
